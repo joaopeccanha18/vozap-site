@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Política de privacidade do VoZap</title>
+<meta name="description" content="Que dados o VoZap trata, para onde envia o áudio e como retirar o consentimento.">
+<link rel="icon" href="../icone.png">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<header class="faixa topo">
+  <a class="marca" href="../"><img src="../icone.png" alt="" width="40" height="40">VoZap</a>
+  <nav aria-label="Idioma"><a href="../">Início</a><a href="#english" lang="en">English</a></nav>
+</header>
+<main class="faixa politica">
+<h1>Política de privacidade do VoZap</h1>
+<p><strong>Última atualização:</strong> 29 de dezembro de 2026</p>
+<p>Esta política descreve que dados a extensão <strong>VoZap</strong> trata, para onde os envia e como retirar o consentimento.</p>
+<h3>1. Que Dados São Tratados</h3>
+<ul>
+<li><strong>Só os áudios que escolher:</strong> ao clicar em <strong>"Transcrever"</strong> (ou "Aa", nas versões anteriores à 1.8.0), o áudio dessa mensagem de voz é enviado para transcrição. Ao clicar em <strong>"Transcrever mais"</strong>, são enviados os áudios seguidos da mesma conversa, no número que o botão indica. Nenhum outro áudio, texto, contacto ou conversa é enviado.</li>
+<li><strong>O VoZap não tem servidores próprios</strong> e não guarda áudios nem transcrições.</li>
+</ul>
+<h3>2. Para Onde Vai o Áudio</h3>
+<ul>
+<li><strong>Leitura local:</strong> depois de um desses cliques, a extensão lê, na memória do navegador, o áudio de cada mensagem escolhida, que o WhatsApp põe a tocar por um instante, sem som. Sem esse clique, não lê nem envia áudios.</li>
+<li><strong>Envio à Groq:</strong> o áudio segue diretamente do navegador para a API da <strong>Groq</strong>, um serviço externo de inteligência artificial, por ligação HTTPS/TLS. A chave de ativação acompanha o pedido, para o autenticar.</li>
+<li><strong>Retenção pela Groq:</strong> por predefinição, a Groq não guarda o conteúdo dos pedidos. Pode, no entanto, manter registos até 30 dias, ou mais se a lei o exigir, para investigar erros ou suspeitas de abuso. Esses dados ficam nos <strong>Estados Unidos</strong>. O titular da conta Groq pode desativar esta retenção (<em>Zero Data Retention</em>). Detalhes na <a href="https://console.groq.com/docs/your-data">documentação da Groq</a>.</li>
+<li><strong>Transcrição:</strong> o texto aparece no ecrã e não é guardado pela extensão. Desaparece ao recarregar a página.</li>
+</ul>
+<h3>3. Armazenamento Local</h3>
+<ul>
+<li>A chave de ativação e o registo do consentimento (versão e data) ficam no navegador, em <code>chrome.storage.local</code>, sem encriptação. A extensão não utiliza cookies.</li>
+<li>A chave só é enviada à Groq. Ambos os dados são apagados ao desinstalar a extensão.</li>
+</ul>
+<h3>4. RGPD (Regulamento UE 2016/679)</h3>
+<ul>
+<li><strong>Base legal:</strong> o tratamento baseia-se no <strong>consentimento do utilizador</strong>, pedido antes da primeira transcrição e separado da ativação da chave.</li>
+<li><strong>Retirar o consentimento:</strong> a qualquer momento, no painel da extensão, em "Retirar consentimento". A partir daí, nenhum áudio é enviado.</li>
+<li><strong>Direitos dos titulares:</strong> o VoZap não guarda áudios nem transcrições. Pedidos sobre registos eventualmente mantidos pela Groq devem ser dirigidos à Groq ou ao titular da conta Groq utilizada.</li>
+<li><strong>Áudios de outras pessoas:</strong> as mensagens de voz podem conter dados pessoais de quem as enviou. Confirme que pode partilhá-las com a Groq antes de as transcrever.</li>
+</ul>
+<h3>5. Contacto e Suporte</h3>
+<p>Para esclarecimentos adicionais sobre privacidade, segurança ou suporte técnico:</p>
+<ul>
+<li><strong>Desenvolvedor:</strong> João Paula</li>
+<li><strong>Repositório e Suporte:</strong> <a href="https://github.com/joaopeccanha18">GitHub - joaopeccanha18</a></li>
+</ul>
+<div lang="en" id="english">
+<h2>VoZap privacy policy</h2>
+<p><strong>Last Updated:</strong> December 29, 2026</p>
+<p>This policy describes what data the <strong>VoZap</strong> extension processes, where it sends it and how to withdraw consent.</p>
+<h3>1. What Data Is Processed</h3>
+<ul>
+<li><strong>Only the audio you choose:</strong> when you click <strong>"Transcrever"</strong> (or "Aa", in versions before 1.8.0), the audio of that voice message is sent for transcription. When you click <strong>"Transcrever mais"</strong> (transcribe more), the voice messages that follow one another in the same conversation are sent, in the number shown on the button. No other audio, text, contact or conversation is sent.</li>
+<li><strong>VoZap has no servers of its own</strong> and does not store audio or transcripts.</li>
+</ul>
+<h3>2. Where the Audio Goes</h3>
+<ul>
+<li><strong>Local read:</strong> after one of those clicks, the extension reads the audio of each chosen message from browser memory while WhatsApp plays it for an instant, muted. Without that click it does not read or send audio.</li>
+<li><strong>Sent to Groq:</strong> the audio goes straight from the browser to the API of <strong>Groq</strong>, an external AI service, over HTTPS/TLS. The activation key is sent with the request to authenticate it.</li>
+<li><strong>Retention by Groq:</strong> by default Groq does not retain request content. It may, however, keep logs for up to 30 days, or longer if required by law, to investigate errors or suspected abuse. That data is held in the <strong>United States</strong>. The owner of the Groq account can turn this off (<em>Zero Data Retention</em>). See <a href="https://console.groq.com/docs/your-data">Groq's documentation</a>.</li>
+<li><strong>Transcript:</strong> the text is shown on screen and is not stored by the extension. It disappears when the page reloads.</li>
+</ul>
+<h3>3. Local Storage</h3>
+<ul>
+<li>The activation key and the consent record (version and date) are kept in the browser, in <code>chrome.storage.local</code>, unencrypted. The extension does not use cookies.</li>
+<li>The key is sent only to Groq. Both are deleted when the extension is uninstalled.</li>
+</ul>
+<h3>4. GDPR (EU Regulation 2016/679)</h3>
+<ul>
+<li><strong>Lawful basis:</strong> processing relies on <strong>user consent</strong>, requested before the first transcription and separate from key activation.</li>
+<li><strong>Withdrawing consent:</strong> at any time, in the extension panel, under "Retirar consentimento". From then on no audio is sent.</li>
+<li><strong>Data subject rights:</strong> VoZap does not store audio or transcripts. Requests about any logs kept by Groq should be addressed to Groq or to the owner of the Groq account used.</li>
+<li><strong>Other people's audio:</strong> voice messages may contain personal data of the people who sent them. Make sure you may share them with Groq before transcribing.</li>
+</ul>
+<h3>5. Contact &amp; Support</h3>
+<p>For any questions regarding privacy or technical support:</p>
+<ul>
+<li><strong>Developer:</strong> João Paula</li>
+<li><strong>GitHub Repository:</strong> <a href="https://github.com/joaopeccanha18">joaopeccanha18</a></li>
+</ul>
+</div>
+</main>
+</body>
+</html>

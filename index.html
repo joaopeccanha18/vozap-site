@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VoZap: leia os áudios do WhatsApp Web</title>
+<meta name="description" content="Extensão para Chrome que transcreve as mensagens de voz do WhatsApp Web dentro da própria conversa.">
+<meta property="og:title" content="VoZap: leia os áudios do WhatsApp Web">
+<meta property="og:description" content="Transcreva as mensagens de voz dentro da própria conversa.">
+<meta property="og:type" content="website">
+<link rel="icon" href="icone.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="faixa topo">
+  <a class="marca" href="./"><img src="icone.png" alt="" width="40" height="40">VoZap</a>
+  <nav aria-label="Principal"><a href="#como-funciona">Como funciona</a><a href="privacidade/">Privacidade</a></nav>
+</header>
+<main>
+  <section class="faixa abre">
+    <h1>Leia os áudios do WhatsApp Web</h1>
+    <div>
+      <p>O VoZap transcreve as mensagens de voz dentro da conversa. Você lê, copia e responde sem precisar ouvir cada uma.</p>
+      <a class="acao" href="https://chromewebstore.google.com/detail/vozap/ojbpahomfglogmcnnacgfdfgikiimlii">Instalar pela Chrome Web Store</a>
+      <!-- Remover esta nota quando a 1.8.0 estiver aprovada na loja. -->
+      <p class="nota">A versão mostrada aqui é a 1.8.0, que ainda vai chegar à loja. A versão atual transcreve um áudio por vez, pelo botão “Aa”.</p>
+    </div>
+  </section>
+  <section class="faixa" aria-label="Demonstração">
+    <div class="demo">
+      <div class="conversa"><div class="msgs" id="msgs"></div><div class="barra" id="barra" aria-live="polite"></div></div>
+      <div class="colado"><h2>O que fica copiado</h2><p id="colado"></p></div>
+    </div>
+    <p class="nota legenda">Demonstração com uma conversa inventada. Nenhum áudio é enviado por esta página.</p>
+  </section>
+  <section class="faixa parte" id="como-funciona">
+    <h2>Pronto para usar em três passos</h2>
+    <ol class="passos">
+      <li><h3>Instale e cole sua chave</h3><p>O VoZap usa a sua chave da Groq, o serviço que faz a transcrição. Você cria a chave no <a href="https://console.groq.com/keys">painel da Groq</a>.</p></li>
+      <li><h3>Autorize o envio</h3><p>Antes do primeiro áudio, o VoZap explica o que será enviado e pede sua autorização. Você pode retirá-la quando quiser.</p></li>
+      <li><h3>Clique em Transcrever</h3><p>O texto aparece embaixo do áudio. Se vieram vários seguidos, transcreva todos e copie tudo em ordem, com a hora de cada um.</p></li>
+    </ol>
+  </section>
+  <section class="faixa parte">
+    <h2>Para onde vai o áudio</h2>
+    <dl class="dados">
+      <div><dt>O que é enviado</dt><dd>Só os áudios que você escolher. Eles vão direto do seu navegador para a Groq, por conexão HTTPS.</dd></div>
+      <div><dt>O que o VoZap guarda</dt><dd>Sua chave e o registro da autorização, no seu navegador. O VoZap não tem servidores próprios e não guarda áudios nem transcrições.</dd></div>
+      <div><dt>O que a Groq pode guardar</dt><dd>Registros por até 30 dias, ou mais se a lei exigir, para investigar erros ou abusos. O dono da conta pode desativar isso no painel da Groq, com a opção Zero Data Retention.</dd></div>
+      <div><dt>Áudios de outras pessoas</dt><dd>Uma mensagem de voz pode ter dados pessoais de quem a enviou. Confirme que você pode compartilhá-la com a Groq antes de transcrever.</dd></div>
+    </dl>
+    <p class="depois"><a href="privacidade/">Ler a política de privacidade</a></p>
+  </section>
+  <section class="fim"><div class="faixa">
+    <div><h2>Do que você precisa</h2><p>Chrome 111 ou mais recente no computador, WhatsApp Web e uma chave da Groq. A transcrição é feita em português.</p></div>
+    <a class="acao" href="https://chromewebstore.google.com/detail/vozap/ojbpahomfglogmcnnacgfdfgikiimlii">Instalar pela Chrome Web Store</a>
+  </div></section>
+</main>
+<footer class="faixa rodape nota"><span>VoZap, desenvolvido por <a href="https://github.com/joaopeccanha18">João Paula</a></span><span>O VoZap não é um produto do WhatsApp, da Meta ou da Groq.</span></footer>
+<script src="demo.js"></script>
+</body>
+</html>
